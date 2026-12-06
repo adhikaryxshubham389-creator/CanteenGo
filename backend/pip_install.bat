@@ -1,0 +1,2 @@
+@echo off
+"C:\Users\SHUBHAM ADKY\AppData\Local\Microsoft\WindowsApps\python.exe" -m pip install Django==4.2.30 djangorestframework==3.14.3 djangorestframework-simplejwt==5.3.1 django-cors-headers==4.3.0

@@ -1,0 +1,2 @@
+@echo off
+"C:\Users\SHUBHAM ADKY\AppData\Local\Microsoft\WindowsApps\python.exe" -c "import pkg_resources; [print(d.project_name, d.version) for d in sorted(pkg_resources.working_set, key=lambda d: d.project_name.lower()) if 'mssql' in d.project_name.lower()]"

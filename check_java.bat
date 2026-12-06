@@ -1,0 +1,17 @@
+@echo off
+echo "=== Checking Java installations ==="
+echo "1. Checking JAVA_HOME:"
+echo %JAVA_HOME%
+echo ""
+echo "2. Checking Flutter embedded Java:"
+dir "C:\Users\SHUBHAM ADKY\Downloads\flutter new\jre" 2>&1 | findstr /i "version" | findstr /c:"1\."
+echo ""
+echo "3. Checking Android Studio embedded Java:"
+dir "C:\Program Files\Android\Android Studio\jbr" 2>&1 | findstr /i "version" | findstr /c:"1\."
+echo ""
+echo "4. Checking common Java locations:"
+dir "C:\Program Files\Java" 2>&1 | findstr /i "jdk\|jre" | findstr /c:"1\."
+echo ""
+echo "5. Checking flutter doctor:"
+cd /d "C:\Users\SHUBHAM ADKY\Downloads\canteengomain"
+flutter doctor -v 2>&1 | findstr /i "java\|jdk\|jre"
